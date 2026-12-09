@@ -104,14 +104,14 @@
       "meta_en": "Exhibition · Pinakothek der Moderne, Munich"
     },
     {
-      "id": "fai",
-      "title": "Giornate FAI",
-      "year": 2023,
-      "meta": "Cassa Depositi e Prestiti · Roma",
-      "description": "Supporto all’organizzazione e all’accoglienza del pubblico durante l’apertura straordinaria della sede.",
-      "title_en": "FAI Open Days",
-      "meta_en": "Cassa Depositi e Prestiti · Rome",
-      "description_en": "Support with event organisation and visitor reception during the special public opening of the headquarters."
+      "id": "fuori-tangeri",
+      "title": "FUORI — Tangeri",
+      "title_en": "FUORI — Tangier",
+      "year": 2024,
+      "meta": "Organizzazione del viaggio di studi · Progettazione Urbana, Roma Tre",
+      "meta_en": "Study trip organisation · Urban Design, Roma Tre University",
+      "description": "Collaborazione all’organizzazione del viaggio di studi a Tangeri per la laurea magistrale in Progettazione Urbana: contatti con interlocutori locali, pianificazione e logistica.",
+      "description_en": "Collaboration in organising the study trip to Tangier for the master’s degree in Urban Design: liaison with local contacts, planning and logistics."
     },
     {
       "id": "bartlett",
@@ -127,5 +127,63 @@
     }
   ],
   "bio": "Nata a Roma nel 2001, si laurea con lode in Progettazione Urbana presso l’Università Roma Tre nel 2026, dopo periodi di studio all’ENSA Paris-Malaquais e alla Technische Universität München.\n\nNel 2026 collabora a Parigi con Studio Mathieu Lucas e Wagon Landscaping. Attualmente è iscritta al master di II livello Future Garden presso l’Università Iuav di Venezia.\n\nLa sua attività si sviluppa tra progettazione del paesaggio e ricerca territoriale, con particolare interesse per le relazioni tra processi ecologici e trasformazioni del territorio.",
-  "bio_en": "Born in Rome in 2001, she graduated with honours in Urban Design from Roma Tre University in 2026, following periods of study at ENSA Paris-Malaquais and the Technical University of Munich.\n\nIn 2026 she collaborated with Studio Mathieu Lucas and Wagon Landscaping in Paris. She is currently enrolled in the postgraduate second-level master’s programme Future Garden at Iuav University of Venice.\n\nHer work spans landscape design and territorial research, with a particular interest in the relationships between ecological processes and territorial transformations."
+  "bio_en": "Born in Rome in 2001, she graduated with honours in Urban Design from Roma Tre University in 2026, following periods of study at ENSA Paris-Malaquais and the Technical University of Munich.\n\nIn 2026 she collaborated with Studio Mathieu Lucas and Wagon Landscaping in Paris. She is currently enrolled in the postgraduate second-level master’s programme Future Garden at Iuav University of Venice.\n\nHer work spans landscape design and territorial research, with a particular interest in the relationships between ecological processes and territorial transformations.",
+  "volunteering": [
+    {
+      "id": "fai",
+      "title": "Giornate FAI",
+      "year": 2023,
+      "meta": "Cassa Depositi e Prestiti · Roma",
+      "description": "Supporto all’organizzazione e all’accoglienza del pubblico durante l’apertura straordinaria della sede.",
+      "title_en": "FAI Open Days",
+      "meta_en": "Cassa Depositi e Prestiti · Rome",
+      "description_en": "Support with event organisation and visitor reception during the special public opening of the headquarters."
+    },
+    {
+      "id": "agesci",
+      "title": "AGESCI — Roma 45",
+      "year": 2022,
+      "date": "2010–2022",
+      "meta": "Scout, aiuto capo e capo · Roma",
+      "meta_en": "Scout, assistant leader and leader · Rome",
+      "description": "Percorso scout e attività educative di gruppo, con progressiva assunzione di responsabilità organizzative ed educative.",
+      "description_en": "Scouting and group educational activities, with increasing organisational and educational responsibilities."
+    },
+    {
+      "id": "agape",
+      "title": "Associazione Agape Onlus",
+      "year": 2018,
+      "date": "Dicembre 2017–maggio 2018",
+      "date_en": "December 2017–May 2018",
+      "meta": "Assistente ai laboratori artistici",
+      "meta_en": "Art workshop assistant",
+      "description": "Volontariato a supporto di corsi e laboratori artistici rivolti a persone con disabilità intellettive.",
+      "description_en": "Voluntary support for art courses and workshops for people with intellectual disabilities."
+    },
+    {
+      "id": "santegidio",
+      "title": "Scuola della Pace — Comunità di Sant’Egidio",
+      "title_en": "School of Peace — Community of Sant’Egidio",
+      "year": 2016,
+      "meta": "Volontariato educativo · Roma",
+      "meta_en": "Educational volunteering · Rome",
+      "description": "Attività educative e di accompagnamento rivolte ai bambini della Scuola della Pace.",
+      "description_en": "Educational and support activities for children attending the School of Peace."
+    },
+    {
+      "id": "caritas",
+      "title": "Caritas",
+      "meta": "Volontariato sociale",
+      "meta_en": "Social volunteering",
+      "description": "Brevi esperienze di servizio in mensa e distribuzione di pacchi alimentari.",
+      "description_en": "Short volunteering experiences in meal service and food parcel distribution."
+    },
+    {
+      "id": "centro-dipendenze",
+      "title": "Centro per le dipendenze",
+      "title_en": "Addiction support centre",
+      "meta": "Breve esperienza di volontariato",
+      "meta_en": "Short volunteering experience"
+    }
+  ]
 }
