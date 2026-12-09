@@ -210,6 +210,24 @@
       ]
     },
     {
+      "id": "marciapiede-fresco",
+      "title": "Marciapiede Fresco",
+      "title_en": "Marciapiede Fresco — Cool Sidewalk",
+      "year": 2023,
+      "date": "4 dicembre 2023",
+      "date_en": "4 December 2023",
+      "meta": "Workshop · Marco Ranzato, Università Roma Tre · Ostiense, Roma",
+      "meta_en": "Workshop · Marco Ranzato, Roma Tre University · Ostiense, Rome",
+      "description": "Partecipazione al workshop Marciapiede Fresco, dedicato alla sperimentazione di materiali a elevata riflettanza solare (cool materials) per migliorare il comfort termico dello spazio pubblico, nell’ambito della ricerca PEDFORALL.",
+      "description_en": "Participation in the Marciapiede Fresco workshop, exploring high solar reflectance materials (cool materials) to improve thermal comfort in public space as part of the PEDFORALL research project.",
+      "links": [
+        {
+          "label": "Documentazione del workshop",
+          "url": "https://www.researchgate.net/publication/393362385_Spatial_Design_for_the_Energy_Transition_Exploring_Tools_and_Approaches_in_Consolidated_Urban_Contexts"
+        }
+      ]
+    },
+    {
       "id": "bartlett",
       "title": "Scuola estiva di architettura",
       "year": 2019,
