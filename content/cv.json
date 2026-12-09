@@ -150,6 +150,17 @@
       "description_en": "Scouting and group educational activities, with increasing organisational and educational responsibilities."
     },
     {
+      "id": "santegidio",
+      "title": "Scuola della Pace — Comunità di Sant’Egidio",
+      "title_en": "School of Peace — Community of Sant’Egidio",
+      "year": 2019,
+      "meta": "Volontariato educativo · Roma",
+      "meta_en": "Educational volunteering · Rome",
+      "description": "Attività educative e di accompagnamento rivolte ai bambini della Scuola della Pace.",
+      "description_en": "Educational and support activities for children attending the School of Peace.",
+      "date": "2016–2019"
+    },
+    {
       "id": "agape",
       "title": "Associazione Agape Onlus",
       "year": 2018,
@@ -159,31 +170,6 @@
       "meta_en": "Art workshop assistant",
       "description": "Volontariato a supporto di corsi e laboratori artistici rivolti a persone con disabilità intellettive.",
       "description_en": "Voluntary support for art courses and workshops for people with intellectual disabilities."
-    },
-    {
-      "id": "santegidio",
-      "title": "Scuola della Pace — Comunità di Sant’Egidio",
-      "title_en": "School of Peace — Community of Sant’Egidio",
-      "year": 2016,
-      "meta": "Volontariato educativo · Roma",
-      "meta_en": "Educational volunteering · Rome",
-      "description": "Attività educative e di accompagnamento rivolte ai bambini della Scuola della Pace.",
-      "description_en": "Educational and support activities for children attending the School of Peace."
-    },
-    {
-      "id": "caritas",
-      "title": "Caritas",
-      "meta": "Volontariato sociale",
-      "meta_en": "Social volunteering",
-      "description": "Brevi esperienze di servizio in mensa e distribuzione di pacchi alimentari.",
-      "description_en": "Short volunteering experiences in meal service and food parcel distribution."
-    },
-    {
-      "id": "centro-dipendenze",
-      "title": "Centro per le dipendenze",
-      "title_en": "Addiction support centre",
-      "meta": "Breve esperienza di volontariato",
-      "meta_en": "Short volunteering experience"
     }
   ]
 }
