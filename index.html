@@ -34,6 +34,10 @@ html, body { background-color: #ffffff !important; color: #000000; min-height:10
 @media(max-width:540px){.portrait-frame{width:105px;margin-bottom:16px}}
 
 .project-story{display:flex;flex-direction:column;gap:32px}.story-group{margin:0}.story-group h2{font-size:12px;font-weight:400;margin:0 0 10px}.story-images{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:16px;align-items:start}.story-images a{display:block;min-width:0}.detail .story-images img{width:100%;height:auto;margin:0;display:block}.album-intro .project-subtitle{font-size:13px;margin:0 0 18px}.album-intro .project-meta{font-size:12px;line-height:1.55;margin-bottom:18px}.album-intro .project-description{white-space:pre-line}.story-images a:hover{opacity:.93}@media(max-width:750px){.story-images{grid-template-columns:1fr}.project-story{gap:24px}}
+
+/* Five CV categories; use the stacked chronology on smaller displays. */
+@media(min-width:1051px){.matrix{grid-template-columns:48px repeat(5,minmax(0,1fr))}}
+@media(max-width:1050px){.matrix{display:block}.matrix-head{display:none}.matrix-year{font-weight:700;padding-bottom:8px}.matrix-cell{border:0;padding:0 0 15px}.matrix-cell:empty{display:none}.mobile-group{display:block;font-size:11px;color:#666;margin-bottom:6px}.matrix .entry{font-size:14px}.matrix .entry small{font-size:11px}}
 </style>
 </head>
 <body>
@@ -176,8 +180,11 @@ const other = [
     "description": "Programma intensivo di introduzione all’architettura, dedicato ai principi della progettazione e alle metodologie creative."
   }
 ];
+const volunteering = [];
 const all = [...projects.map(x=>({...x,section:'projects'})),...research.map(x=>({...x,section:'research'})),...archive.map(x=>({...x,section:'archive'})),...education.map(x=>({...x,section:'index'})),...practice.map(x=>({...x,section:'index'})),...other.map(x=>({...x,section:'index'}))];
 const translations = {
+"Volontariato":"Volunteering",
+"Mostre, workshop e organizzazione":"Exhibitions, workshops and organisation",
 "A Cagliari il vento trasporta sale, sabbia, polvere, polline e semi, disegnando connessioni ecologiche invisibili tra mare, lagune e città. Anemone rende percepibili questi flussi attraverso un piccolo giardino botanico nei pressi di Viale Regina Margherita, dove nel Settecento sorse il primo tentativo di giardino botanico della città, poi abbandonato. Una struttura in mattoni di terra, modellata in relazione alle microtopografie e ai venti dominanti, rallenta il vento e intercetta la materia che trasporta. Nel tempo i depositi si accumulano e la vegetazione spontanea emerge. Piuttosto che introdurre una collezione botanica prestabilita, il progetto rivela la vita vegetale già in movimento nel territorio.": "In Cagliari, wind carries salt, sand, dust, pollen and seeds, tracing invisible ecological connections between sea, lagoons and city. Anemone makes these flows perceptible through a tiny botanical garden near Viale Regina Margherita, the site of the city’s first attempt at a botanical garden in the eighteenth century, later abandoned. An earth-brick structure, shaped in relation to microtopography and prevailing winds, slows the wind and captures the matter it carries. Over time, deposits accumulate and spontaneous vegetation emerges. Rather than introducing a predetermined botanical collection, the project reveals the botanical life already in motion across the territory.",
 "Rendere visibile ciò che il vento trasporta": "Making visible what the wind carries",
 "Alizée e Ilaria": "Alizée and Ilaria",
@@ -306,13 +313,13 @@ function heading(title){main.append(el('h2','section-title',t(title)))}
 function curriculum(){
  heading('CV');
  const m=el('div','matrix');
- const groups=[['Formazione',education],['Pratica',practice],['Ricerca',research],['Mostre e workshop',other]];
+ const groups=[['Formazione',education],['Pratica',practice],['Ricerca',research],['Mostre, workshop e organizzazione',other],['Volontariato',volunteering]];
  m.append(el('div','matrix-head',''));
  for(const [name] of groups)m.append(el('div','matrix-head',t(name)));
- const years=[...new Set(groups.flatMap(g=>g[1].map(x=>x.year).filter(Boolean)))].sort((a,b)=>b-a);
+ const years=[...new Set(groups.flatMap(g=>g[1].map(x=>x.year).filter(Boolean)))].sort((a,b)=>b-a);if(groups.some(g=>g[1].some(x=>!x.year)))years.push(null);
  for(const year of years){
-  m.append(el('div','matrix-year',year));
-  for(const [name,items] of groups){const cell=el('div','matrix-cell');const filtered=items.filter(x=>x.year===year);if(filtered.length){cell.append(el('div','mobile-group',t(name)));filtered.forEach(x=>cell.append(entry(x)))}m.append(cell)}
+  m.append(el('div','matrix-year',year??'—'));
+  for(const [name,items] of groups){const cell=el('div','matrix-cell');const filtered=items.filter(x=>year===null?!x.year:x.year===year);if(filtered.length){cell.append(el('div','mobile-group',t(name)));filtered.forEach(x=>cell.append(entry(x)))}m.append(cell)}
  }
  main.append(m);
 }
@@ -351,13 +358,13 @@ for(const button of document.querySelectorAll('[data-lang]'))button.addEventList
  lang=button.dataset.lang;try{localStorage.setItem('anna-language',lang)}catch{}updateLanguage();render(true);
 });
 window.addEventListener('hashchange',()=>{if(!location.hash.startsWith('#entry/'))detailOrigin='';render()});async function loadEditableContent(){
- const groups={projects,archive,research,education,practice,other};
+ const groups={projects,archive,research,education,practice,other,volunteering};
  const names=['projects','archive','research','cv'];
  const loaded=await Promise.all(names.map(async n=>{try{const res=await fetch('content/'+n+'.json',{cache:'no-cache'});if(!res.ok)throw Error(res.status);return await res.json()}catch(e){console.warn('Content fallback:',n,e);return null}}));
  function replaceItems(name,items){if(!Array.isArray(items))return;const clean=items.filter(x=>x&&x.id&&x.title).map(x=>({...x,...(name==='archive'?{album:true}:{})}));groups[name].splice(0,groups[name].length,...clean);for(const x of clean){for(const k of Object.keys(x)){if(k.endsWith('_en')&&typeof x[k]==='string'&&x[k]&&typeof x[k.slice(0,-3)]==='string')translations[x[k.slice(0,-3)]]=x[k]}}}
  for(let i=0;i<3;i++)replaceItems(names[i],loaded[i]);
- const cv=loaded[3];if(cv){for(const k of ['education','practice','other'])replaceItems(k,cv[k]);if(typeof cv.bio==='string')cmsBio={bio:cv.bio,bio_en:cv.bio_en};}
- all.splice(0,all.length,...projects.map(x=>({...x,section:'projects'})),...research.map(x=>({...x,section:'research'})),...archive.map(x=>({...x,section:'archive'})),...education.map(x=>({...x,section:'index'})),...practice.map(x=>({...x,section:'index'})),...other.map(x=>({...x,section:'index'})));
+ const cv=loaded[3];if(cv){for(const k of ['education','practice','other','volunteering'])replaceItems(k,cv[k]);if(typeof cv.bio==='string')cmsBio={bio:cv.bio,bio_en:cv.bio_en};}
+ all.splice(0,all.length,...projects.map(x=>({...x,section:'projects'})),...research.map(x=>({...x,section:'research'})),...archive.map(x=>({...x,section:'archive'})),...education.map(x=>({...x,section:'index'})),...practice.map(x=>({...x,section:'index'})),...other.map(x=>({...x,section:'index'})),...volunteering.map(x=>({...x,section:'index'})));
 }
 cmsBio={bio:"Nata a Roma nel 2001, si laurea con lode in Progettazione Urbana presso l’Università Roma Tre nel 2026, dopo periodi di studio all’ENSA Paris-Malaquais e alla Technische Universität München.\n\nNel 2026 collabora a Parigi con Studio Mathieu Lucas e Wagon Landscaping. Attualmente è iscritta al master di II livello Future Garden presso l’Università Iuav di Venezia.\n\nLa sua attività si sviluppa tra progettazione del paesaggio e ricerca territoriale, con particolare interesse per le relazioni tra processi ecologici e trasformazioni del territorio.",bio_en:"Born in Rome in 2001, she graduated with honours in Urban Design from Roma Tre University in 2026, following periods of study at ENSA Paris-Malaquais and the Technical University of Munich.\n\nIn 2026 she collaborated with Studio Mathieu Lucas and Wagon Landscaping in Paris. She is currently enrolled in the postgraduate second-level master’s programme Future Garden at Iuav University of Venice.\n\nHer work spans landscape design and territorial research, with a particular interest in the relationships between ecological processes and territorial transformations."};
 updateLanguage();render();loadEditableContent().then(()=>{updateLanguage();render(true)});
