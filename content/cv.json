@@ -8,7 +8,13 @@
       "meta": "Università Iuav di Venezia · Master di II livello",
       "description": "Master universitario di II livello in corso. Conseguimento del titolo previsto a dicembre 2027.",
       "meta_en": "Iuav University of Venice · Second-level postgraduate master’s programme",
-      "description_en": "Second-level postgraduate master’s programme in progress. Expected completion in December 2027."
+      "description_en": "Second-level postgraduate master’s programme in progress. Expected completion in December 2027.",
+      "links": [
+        {
+          "label": "Master Future Garden",
+          "url": "https://www.iuav.it/it/master/future-garden"
+        }
+      ]
     },
     {
       "id": "lm4",
@@ -21,6 +27,10 @@
         {
           "label": "Vai al progetto di tesi",
           "url": "#entry/paesaggio-anfibio"
+        },
+        {
+          "label": "Corso di laurea",
+          "url": "https://www.uniroma3.it/corsi/dipartimento-di-architettura/lm/2025-2026/architettura-progettazione-urbana-0580707300500002/"
         }
       ],
       "title_en": "Master’s degree in Urban Design",
@@ -35,7 +45,17 @@
       "meta": "Erasmus+ magistrale · Monaco di Baviera",
       "description": "Esperienza di studio in Germania. Corsi: Green Technologies – Living Architecture, Affordable Housing, Closing the Circle, Structural Design Research e Integrated Product Design.",
       "meta_en": "Erasmus+ master’s exchange · Munich",
-      "description_en": "Study period in Germany. Courses: Green Technologies – Living Architecture, Affordable Housing, Closing the Circle, Structural Design Research and Integrated Product Design."
+      "description_en": "Study period in Germany. Courses: Green Technologies – Living Architecture, Affordable Housing, Closing the Circle, Structural Design Research and Integrated Product Design.",
+      "links": [
+        {
+          "label": "Green Technologies in Landscape Architecture",
+          "url": "https://www.arc.ed.tum.de/en/gtla/professorship/"
+        },
+        {
+          "label": "Integrated Product Design",
+          "url": "https://www.arc.ed.tum.de/en/ipd/about/"
+        }
+      ]
     },
     {
       "id": "triennale",
@@ -46,7 +66,13 @@
       "description": "Titolo conseguito il 21 dicembre 2023.",
       "title_en": "Bachelor’s degree in Architectural Sciences",
       "meta_en": "Roma Tre University · L-17",
-      "description_en": "Awarded on 21 December 2023."
+      "description_en": "Awarded on 21 December 2023.",
+      "links": [
+        {
+          "label": "Dipartimento di Architettura · Corsi di laurea",
+          "url": "https://architettura.uniroma3.it/didattica/corsi-di-laurea-e-laurea-magistrale/"
+        }
+      ]
     },
     {
       "id": "malaquais",
@@ -56,7 +82,13 @@
       "meta": "Erasmus+ triennale · Parigi",
       "description": "École nationale supérieure d’architecture Paris-Malaquais.",
       "date_en": "February–June 2022",
-      "meta_en": "Erasmus+ bachelor’s exchange · Paris"
+      "meta_en": "Erasmus+ bachelor’s exchange · Paris",
+      "links": [
+        {
+          "label": "ENSA Paris-Malaquais",
+          "url": "https://paris-malaquais.archi.fr/"
+        }
+      ]
     }
   ],
   "practice": [
@@ -69,7 +101,13 @@
       "description": "Esperienza in corso (conclusione prevista a dicembre 2026). Collaborazione alla progettazione di spazi aperti, elaborazione di disegni e materiali grafici, approfondimento di strategie vegetali.",
       "date_en": "October–December 2026",
       "meta_en": "Landscape architecture internship · Paris",
-      "description_en": "Internship in progress (expected completion in December 2026). Collaboration on open space design, drawings and graphic material, and development of planting strategies."
+      "description_en": "Internship in progress (expected completion in December 2026). Collaboration on open space design, drawings and graphic material, and development of planting strategies.",
+      "links": [
+        {
+          "label": "Wagon Landscaping",
+          "url": "https://www.wagon-landscaping.fr/"
+        }
+      ]
     },
     {
       "id": "mathieu",
@@ -80,7 +118,13 @@
       "description": "Analisi territoriali e progettuali, ricerca paesaggistica, sviluppo di proposte per spazi pubblici e produzione di elaborati grafici dalla scala territoriale al dettaglio.",
       "date_en": "April–September 2026",
       "meta_en": "Landscape architecture internship · Paris",
-      "description_en": "Territorial and design analysis, landscape research, development of public space proposals and graphic material from territorial scale to detail."
+      "description_en": "Territorial and design analysis, landscape research, development of public space proposals and graphic material from territorial scale to detail.",
+      "links": [
+        {
+          "label": "Studio Mathieu Lucas",
+          "url": "https://studiomathieulucas.com/"
+        }
+      ]
     },
     {
       "id": "quirinale",
@@ -90,7 +134,13 @@
       "meta": "Mediazione culturale · Roma",
       "description": "Accompagnamento dei visitatori negli spazi istituzionali, storici, artistici e architettonici del Palazzo, con attività di divulgazione culturale.",
       "meta_en": "Cultural mediation · Rome",
-      "description_en": "Guided visits through the institutional, historical, artistic and architectural spaces of the palace, including cultural interpretation."
+      "description_en": "Guided visits through the institutional, historical, artistic and architectural spaces of the palace, including cultural interpretation.",
+      "links": [
+        {
+          "label": "Palazzo del Quirinale",
+          "url": "https://palazzo.quirinale.it/"
+        }
+      ]
     }
   ],
   "other": [
@@ -117,8 +167,19 @@
       "year": 2025,
       "date": "2024–2025",
       "meta": "Esposizione · Pinakothek der Moderne, Monaco",
-      "target": "fab-tree-hab",
-      "meta_en": "Exhibition · Pinakothek der Moderne, Munich"
+      "meta_en": "Exhibition · Pinakothek der Moderne, Munich",
+      "links": [
+        {
+          "label": "Mostra ufficiale",
+          "url": "https://www.architekturmuseum.de/en/exhibitions/trees-time-architecture/"
+        },
+        {
+          "label": "Vai al progetto",
+          "url": "#entry/fab-tree-hab"
+        }
+      ],
+      "description": "Esposizione del modello Fab Tree Hab nell’ambito della mostra Trees, Time, Architecture! presso la Pinakothek der Moderne.",
+      "description_en": "Exhibition of the Fab Tree Hab model as part of Trees, Time, Architecture! at the Pinakothek der Moderne."
     },
     {
       "id": "fuori-tangeri",
@@ -158,7 +219,13 @@
       "title_en": "Summer School in Architecture",
       "date_en": "July 2019",
       "meta_en": "The Bartlett, UCL · London",
-      "description_en": "Intensive introductory architecture programme focused on design principles and creative methodologies."
+      "description_en": "Intensive introductory architecture programme focused on design principles and creative methodologies.",
+      "links": [
+        {
+          "label": "The Bartlett · Short courses",
+          "url": "https://www.ucl.ac.uk/bartlett/study/professional-cpd-and-short-courses"
+        }
+      ]
     }
   ],
   "bio": "Nata a Roma nel 2001, si laurea con lode in Progettazione Urbana presso l’Università Roma Tre nel 2026, dopo periodi di studio all’ENSA Paris-Malaquais e alla Technische Universität München.\n\nNel 2026 collabora a Parigi con Studio Mathieu Lucas e Wagon Landscaping. Attualmente è iscritta al master di II livello Future Garden presso l’Università Iuav di Venezia.\n\nLa sua attività si sviluppa tra progettazione del paesaggio e ricerca territoriale, con particolare interesse per le relazioni tra processi ecologici e trasformazioni del territorio.",
@@ -172,7 +239,13 @@
       "description": "Supporto all’organizzazione e all’accoglienza del pubblico durante l’apertura straordinaria della sede.",
       "title_en": "FAI Open Days",
       "meta_en": "Cassa Depositi e Prestiti · Rome",
-      "description_en": "Support with event organisation and visitor reception during the special public opening of the headquarters."
+      "description_en": "Support with event organisation and visitor reception during the special public opening of the headquarters.",
+      "links": [
+        {
+          "label": "Giornate FAI 2023 · CDP",
+          "url": "https://www.cdp.it/pages/it/news/notizie/le-collezioni-del-gruppo-cassa-depositi-e-prestiti-aprono-al-pubblico-in-occasione-delle-giornate-fai/?contentId=PRG44817"
+        }
+      ]
     },
     {
       "id": "agesci",
@@ -182,7 +255,13 @@
       "meta": "Scout, aiuto capo e capo · Roma",
       "meta_en": "Scout, assistant leader and leader · Rome",
       "description": "Percorso scout e attività educative di gruppo, con progressiva assunzione di responsabilità organizzative ed educative.",
-      "description_en": "Scouting and group educational activities, with increasing organisational and educational responsibilities."
+      "description_en": "Scouting and group educational activities, with increasing organisational and educational responsibilities.",
+      "links": [
+        {
+          "label": "AGESCI Lazio · Gruppi",
+          "url": "https://lazio.agesci.it/gruppi-del-lazio/"
+        }
+      ]
     },
     {
       "id": "santegidio",
@@ -193,7 +272,13 @@
       "meta_en": "Educational volunteering · Rome",
       "description": "Attività educative e di accompagnamento rivolte ai bambini della Scuola della Pace.",
       "description_en": "Educational and support activities for children attending the School of Peace.",
-      "date": "2016–2019"
+      "date": "2016–2019",
+      "links": [
+        {
+          "label": "Scuole della Pace",
+          "url": "https://www.santegidio.org/pageID/30076/langID/it/SCUOLE-DELLA-PACE.html"
+        }
+      ]
     },
     {
       "id": "agape",
