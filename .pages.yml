@@ -1,0 +1,631 @@
+{
+  "media": [
+    {
+      "name": "projects",
+      "label": "Immagini dei progetti",
+      "input": "images",
+      "output": "/images"
+    },
+    {
+      "name": "photos",
+      "label": "Fotografie e riferimenti",
+      "input": "parigi-marzo-26",
+      "output": "/parigi-marzo-26"
+    }
+  ],
+  "content": [
+    {
+      "name": "projects",
+      "label": "Progetti",
+      "type": "file",
+      "path": "content/projects.json",
+      "list": true,
+      "fields": [
+        {
+          "name": "id",
+          "label": "Identificativo (unico, senza spazi)",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title",
+          "label": "Titolo",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title_en",
+          "label": "Titolo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "year",
+          "label": "Anno",
+          "type": "number"
+        },
+        {
+          "name": "date",
+          "label": "Periodo",
+          "type": "string"
+        },
+        {
+          "name": "date_en",
+          "label": "Periodo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "description",
+          "label": "Descrizione",
+          "type": "text"
+        },
+        {
+          "name": "description_en",
+          "label": "Descrizione (EN)",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "label": "Categoria",
+          "type": "string"
+        },
+        {
+          "name": "type_en",
+          "label": "Categoria (EN)",
+          "type": "string"
+        },
+        {
+          "name": "place",
+          "label": "Luogo",
+          "type": "string"
+        },
+        {
+          "name": "place_en",
+          "label": "Luogo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "institution",
+          "label": "Istituzione",
+          "type": "string"
+        },
+        {
+          "name": "institution_en",
+          "label": "Istituzione (EN)",
+          "type": "string"
+        },
+        {
+          "name": "collaborators",
+          "label": "Collaboratori",
+          "type": "string"
+        },
+        {
+          "name": "collaborators_en",
+          "label": "Collaboratori (EN)",
+          "type": "string"
+        },
+        {
+          "name": "teachers",
+          "label": "Docenti",
+          "type": "string"
+        },
+        {
+          "name": "teachers_en",
+          "label": "Docenti (EN)",
+          "type": "string"
+        },
+        {
+          "name": "meta",
+          "label": "Informazioni",
+          "type": "string"
+        },
+        {
+          "name": "meta_en",
+          "label": "Informazioni (EN)",
+          "type": "string"
+        },
+        {
+          "name": "subtitle",
+          "label": "Sottotitolo",
+          "type": "string"
+        },
+        {
+          "name": "subtitle_en",
+          "label": "Sottotitolo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "projectStory",
+          "label": "Descrizione nella colonna sinistra",
+          "type": "boolean",
+          "default": true
+        },
+        {
+          "name": "cover",
+          "label": "Copertina",
+          "type": "image",
+          "options": {
+            "media": "projects"
+          }
+        },
+        {
+          "name": "images",
+          "label": "Immagini (in ordine)",
+          "type": "image",
+          "options": {
+            "media": "projects",
+            "multiple": true,
+            "unique": true
+          }
+        },
+        {
+          "name": "links",
+          "label": "Collegamenti",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "label",
+              "label": "Testo",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "URL",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "archive",
+      "label": "Riferimenti e album",
+      "type": "file",
+      "path": "content/archive.json",
+      "list": true,
+      "fields": [
+        {
+          "name": "id",
+          "label": "Identificativo (unico, senza spazi)",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title",
+          "label": "Titolo",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title_en",
+          "label": "Titolo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "year",
+          "label": "Anno",
+          "type": "number"
+        },
+        {
+          "name": "date",
+          "label": "Periodo",
+          "type": "string"
+        },
+        {
+          "name": "date_en",
+          "label": "Periodo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "description",
+          "label": "Descrizione",
+          "type": "text"
+        },
+        {
+          "name": "description_en",
+          "label": "Descrizione (EN)",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "label": "Categoria",
+          "type": "string"
+        },
+        {
+          "name": "type_en",
+          "label": "Categoria (EN)",
+          "type": "string"
+        },
+        {
+          "name": "place",
+          "label": "Luogo",
+          "type": "string"
+        },
+        {
+          "name": "place_en",
+          "label": "Luogo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "credit",
+          "label": "Crediti",
+          "type": "text"
+        },
+        {
+          "name": "credit_en",
+          "label": "Crediti (EN)",
+          "type": "text"
+        },
+        {
+          "name": "cover",
+          "label": "Copertina",
+          "type": "image",
+          "options": {
+            "media": "photos"
+          }
+        },
+        {
+          "name": "images",
+          "label": "Immagini (in ordine)",
+          "type": "image",
+          "options": {
+            "media": "photos",
+            "multiple": true,
+            "unique": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "research",
+      "label": "Ricerca",
+      "type": "file",
+      "path": "content/research.json",
+      "list": true,
+      "fields": [
+        {
+          "name": "id",
+          "label": "Identificativo (unico, senza spazi)",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title",
+          "label": "Titolo",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "title_en",
+          "label": "Titolo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "year",
+          "label": "Anno",
+          "type": "number"
+        },
+        {
+          "name": "date",
+          "label": "Periodo",
+          "type": "string"
+        },
+        {
+          "name": "date_en",
+          "label": "Periodo (EN)",
+          "type": "string"
+        },
+        {
+          "name": "description",
+          "label": "Descrizione",
+          "type": "text"
+        },
+        {
+          "name": "description_en",
+          "label": "Descrizione (EN)",
+          "type": "text"
+        },
+        {
+          "name": "meta",
+          "label": "Informazioni",
+          "type": "string"
+        },
+        {
+          "name": "meta_en",
+          "label": "Informazioni (EN)",
+          "type": "string"
+        },
+        {
+          "name": "links",
+          "label": "Collegamenti",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "label",
+              "label": "Testo",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "URL",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cv",
+      "label": "CV e biografia",
+      "type": "file",
+      "path": "content/cv.json",
+      "fields": [
+        {
+          "name": "bio",
+          "label": "Biografia",
+          "type": "text"
+        },
+        {
+          "name": "bio_en",
+          "label": "Biografia (EN)",
+          "type": "text"
+        },
+        {
+          "name": "education",
+          "label": "Formazione",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Identificativo (unico, senza spazi)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Titolo",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_en",
+              "label": "Titolo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "year",
+              "label": "Anno",
+              "type": "number"
+            },
+            {
+              "name": "date",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "date_en",
+              "label": "Periodo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Descrizione",
+              "type": "text"
+            },
+            {
+              "name": "description_en",
+              "label": "Descrizione (EN)",
+              "type": "text"
+            },
+            {
+              "name": "meta",
+              "label": "Informazioni",
+              "type": "string"
+            },
+            {
+              "name": "meta_en",
+              "label": "Informazioni (EN)",
+              "type": "string"
+            },
+            {
+              "name": "target",
+              "label": "Identificativo del progetto collegato",
+              "type": "string"
+            },
+            {
+              "name": "links",
+              "label": "Collegamenti",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Testo",
+                  "type": "string"
+                },
+                {
+                  "name": "url",
+                  "label": "URL",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "practice",
+          "label": "Pratica",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Identificativo (unico, senza spazi)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Titolo",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_en",
+              "label": "Titolo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "year",
+              "label": "Anno",
+              "type": "number"
+            },
+            {
+              "name": "date",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "date_en",
+              "label": "Periodo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Descrizione",
+              "type": "text"
+            },
+            {
+              "name": "description_en",
+              "label": "Descrizione (EN)",
+              "type": "text"
+            },
+            {
+              "name": "meta",
+              "label": "Informazioni",
+              "type": "string"
+            },
+            {
+              "name": "meta_en",
+              "label": "Informazioni (EN)",
+              "type": "string"
+            },
+            {
+              "name": "target",
+              "label": "Identificativo del progetto collegato",
+              "type": "string"
+            },
+            {
+              "name": "links",
+              "label": "Collegamenti",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Testo",
+                  "type": "string"
+                },
+                {
+                  "name": "url",
+                  "label": "URL",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "other",
+          "label": "Mostre e workshop",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Identificativo (unico, senza spazi)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Titolo",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_en",
+              "label": "Titolo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "year",
+              "label": "Anno",
+              "type": "number"
+            },
+            {
+              "name": "date",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "date_en",
+              "label": "Periodo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Descrizione",
+              "type": "text"
+            },
+            {
+              "name": "description_en",
+              "label": "Descrizione (EN)",
+              "type": "text"
+            },
+            {
+              "name": "meta",
+              "label": "Informazioni",
+              "type": "string"
+            },
+            {
+              "name": "meta_en",
+              "label": "Informazioni (EN)",
+              "type": "string"
+            },
+            {
+              "name": "target",
+              "label": "Identificativo del progetto collegato",
+              "type": "string"
+            },
+            {
+              "name": "links",
+              "label": "Collegamenti",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Testo",
+                  "type": "string"
+                },
+                {
+                  "name": "url",
+                  "label": "URL",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "content": {
+      "merge": true
+    }
+  }
+}
