@@ -1,0 +1,34 @@
+[
+  {
+    "id": "parigi-marzo-26",
+    "title": "Parigi, marzo 2026",
+    "year": 2026,
+    "date": "Marzo 2026",
+    "type": "Fotografie",
+    "place": "Parigi, Francia",
+    "album": true,
+    "description": "Un ritorno a Parigi, a marzo. Luoghi familiari ritrovati attraverso uno sguardo diverso, percorsi ancora da inventare. Le immagini abitano il tempo sospeso tra ciò che è stato e ciò che comincia.",
+    "credit": "Le fotografie sono state sviluppate insieme ad Andrea Costantino nella sua camera oscura a Roma.",
+    "cover": "/parigi-marzo-26/07.jpg",
+    "images": [
+      "/parigi-marzo-26/01.jpg",
+      "/parigi-marzo-26/02.jpg",
+      "/parigi-marzo-26/03.jpg",
+      "/parigi-marzo-26/04.jpg",
+      "/parigi-marzo-26/05.jpg",
+      "/parigi-marzo-26/06.jpg",
+      "/parigi-marzo-26/07.jpg",
+      "/parigi-marzo-26/08.jpg",
+      "/parigi-marzo-26/09.jpg",
+      "/parigi-marzo-26/10.jpg",
+      "/parigi-marzo-26/11.jpg",
+      "/parigi-marzo-26/12.jpg"
+    ],
+    "title_en": "Paris, March 2026",
+    "date_en": "March 2026",
+    "type_en": "Photographs",
+    "place_en": "Paris, France",
+    "description_en": "A return to Paris in March. Familiar places seen anew, routes yet to be invented. The images inhabit the suspended time between what has been and what is beginning.",
+    "credit_en": "The photographs were developed with Andrea Costantino in his darkroom in Rome."
+  }
+]
