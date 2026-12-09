@@ -15,13 +15,7 @@
     "type_en": "University",
     "institution_en": "Roma Tre University",
     "teachers_en": "Annalisa Metta; Federico Broggini (co-supervisor)",
-    "description_en": "Water as a narrative and spatial framework for the transformation of Isola Sacra.",
-    "links": [
-      {
-        "label": "Corso di laurea",
-        "url": "https://www.uniroma3.it/corsi/dipartimento-di-architettura/lm/2025-2026/architettura-progettazione-urbana-0580707300500002/"
-      }
-    ]
+    "description_en": "Water as a narrative and spatial framework for the transformation of Isola Sacra."
   },
   {
     "id": "gabrovo",
@@ -31,13 +25,7 @@
     "place": "Gabrovo, Bulgaria",
     "cover": "",
     "images": [],
-    "type_en": "Competition",
-    "links": [
-      {
-        "label": "Concorso ufficiale",
-        "url": "https://competition.cjcenter.gabrovo.bg/en/"
-      }
-    ]
+    "type_en": "Competition"
   },
   {
     "id": "anacapri",
@@ -69,13 +57,7 @@
     "place_en": "Cagliari, Italy",
     "collaborators_en": "Alizée and Ilaria",
     "description_en": "In Cagliari, wind carries salt, sand, dust, pollen and seeds, tracing invisible ecological connections between sea, lagoons and city. Anemone makes these flows perceptible through a tiny botanical garden near Viale Regina Margherita, the site of the city’s first attempt at a botanical garden in the eighteenth century, later abandoned. An earth-brick structure, shaped in relation to microtopography and prevailing winds, slows the wind and captures the matter it carries. Over time, deposits accumulate and spontaneous vegetation emerges. Rather than introducing a predetermined botanical collection, the project reveals the botanical life already in motion across the territory.",
-    "subtitle_en": "Making visible what the wind carries",
-    "links": [
-      {
-        "label": "Concorso Botanical Turn",
-        "url": "https://www.non-a.com/botanical-turn/"
-      }
-    ]
+    "subtitle_en": "Making visible what the wind carries"
   },
   {
     "id": "fab-tree-hab",
@@ -90,17 +72,7 @@
     "images": [],
     "type_en": "University",
     "place_en": "Munich, Germany",
-    "description_en": "Living Architecture project. Model exhibited as part of Trees, Time, Architecture! at the Pinakothek der Moderne.",
-    "links": [
-      {
-        "label": "Trees, Time, Architecture!",
-        "url": "https://www.architekturmuseum.de/en/exhibitions/trees-time-architecture/"
-      },
-      {
-        "label": "Green Technologies in Landscape Architecture",
-        "url": "https://www.arc.ed.tum.de/en/gtla/professorship/"
-      }
-    ]
+    "description_en": "Living Architecture project. Model exhibited as part of Trees, Time, Architecture! at the Pinakothek der Moderne."
   },
   {
     "id": "parco-del-movimento",
@@ -158,13 +130,7 @@
     "cover": "",
     "images": [],
     "type_en": "University",
-    "description_en": "Interdisciplinary project developed as part of Integrated Product Design.",
-    "links": [
-      {
-        "label": "Integrated Product Design",
-        "url": "https://www.arc.ed.tum.de/en/ipd/about/"
-      }
-    ]
+    "description_en": "Interdisciplinary project developed as part of Integrated Product Design."
   },
   {
     "id": "mordere-alla-radice",
@@ -174,12 +140,6 @@
     "cover": "",
     "images": [],
     "type_en": "Exhibition design",
-    "place_en": "Palermo, Italy",
-    "links": [
-      {
-        "label": "Scheda nel CV",
-        "url": "#entry/mostra-mordere-alla-radice"
-      }
-    ]
+    "place_en": "Palermo, Italy"
   }
 ]
