@@ -1,0 +1,26 @@
+ANNA D’AMBROSIO — SITO PERSONALE / VERSIONE 18
+
+ANTEPRIMA: aprire index.html in Chrome, Firefox o Safari. Non richiede installazione.
+PUBBLICAZIONE: per aggiornare il sito Netlify esistente, accedere al proprio account,
+selezionare il sito visionary-kleicha-fba4e6 e aprire Deploys. Caricare la cartella
+estratta anna-website-v18 (contenente index.html) nell'area di deploy manuale del sito
+esistente. Non creare un altro sito se si vuole conservare il medesimo indirizzo.
+
+CONTENUTI: nel file index.html cercare la sezione CONTENUTI. I progetti sono nell'array
+projects, in ordine manuale. research, archive, education, practice, other e contacts
+contengono le altre voci. I campi mancanti non vengono mostrati. Le copertine non sono
+state inventate: gli undici quadrati vuoti attendono le immagini originali.
+Per aggiungere immagini: copiarle nella cartella images, quindi impostare cover e/o
+images nella scheda corrispondente. Email professionale e LinkedIn inseriti; telefono, indirizzo di casa e dati identificativi esclusi. Curriculum online aggiornato; PDF e altri link da aggiungere.
+
+NOTA: Date di formazione ricavate dal CV Europass di novembre (triennale 2023, Erasmus Parigi 2022); periodo Quirinale 2022–2023 da confermare, dato che un altro CV riporta date differenti. Date di progetti mancanti indicate S.d. I contributi di ricerca sottoposti a valutazione non sono indicati come pubblicati.
+Questa versione deriva dalla versione 05 del sito sviluppata nella conversazione,
+non dal codice sorgente del progetto ospitato sull'altra piattaforma.
+
+LINGUE: italiano predefinito; selettore ITA / EN in ogni pagina. La scelta viene conservata nel browser quando possibile. Per aggiungere contenuti bilingui, inserire le nuove traduzioni nel dizionario translations. I nomi ufficiali e i titoli propri possono restare nella lingua originale.
+
+VERSIONE 18: etichetta CV in entrambe le lingue, biografia in terza persona, tradotta in inglese.
+
+Competenze sintetizzate in tre ambiti in italiano e inglese.
+RITRATTO: fotografia quadrata in bianco e nero, incorporata nel codice.
+RIFERIMENTI: album Parigi, marzo 2026 con 12 JPEG originali in images/parigi-marzo-26. La settima foto è la copertina. Le foto dell’album non vengono ritagliate.
