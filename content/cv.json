@@ -95,6 +95,23 @@
   ],
   "other": [
     {
+      "id": "mostra-mordere-alla-radice",
+      "title": "Mordere alla radice",
+      "year": 2026,
+      "date": "Giugno 2026",
+      "date_en": "June 2026",
+      "meta": "Organizzazione e allestimento · Studio Topo / Andrea Costantino · Palermo",
+      "meta_en": "Exhibition organisation and installation · Studio Topo / Andrea Costantino · Palermo",
+      "description": "Collaborazione all’organizzazione e all’allestimento della mostra Mordere alla radice a Palermo, con Studio Topo e Andrea Costantino.",
+      "description_en": "Collaboration in the organisation and installation of the exhibition Mordere alla radice in Palermo, with Studio Topo and Andrea Costantino.",
+      "links": [
+        {
+          "label": "Vai al progetto",
+          "url": "#entry/mordere-alla-radice"
+        }
+      ]
+    },
+    {
       "id": "trees-time",
       "title": "Trees, Time, Architecture!",
       "year": 2025,
@@ -112,6 +129,24 @@
       "meta_en": "Study trip organisation · Urban Design, Roma Tre University",
       "description": "Collaborazione all’organizzazione del viaggio di studi a Tangeri per la laurea magistrale in Progettazione Urbana: contatti con interlocutori locali, pianificazione e logistica.",
       "description_en": "Collaboration in organising the study trip to Tangier for the master’s degree in Urban Design: liaison with local contacts, planning and logistics."
+    },
+    {
+      "id": "mostra-urbana-2024",
+      "title": "Urbana — Mostra progetti",
+      "title_en": "Urbana — Project exhibition",
+      "year": 2024,
+      "date": "13 febbraio 2024",
+      "date_en": "13 February 2024",
+      "meta": "Mostra collettiva · Roma Tre, Mattatoio",
+      "meta_en": "Group exhibition · Roma Tre University, Mattatoio",
+      "description": "Mostra dei progetti della laurea magistrale in Architettura – Progettazione Urbana, primo semestre dell’anno accademico 2023–2024. Aula Pirani, Mattatoio, Roma. Partecipazione alla mostra e alla curatela collettiva.",
+      "description_en": "Exhibition of projects from the master’s degree in Architecture – Urban Design, first semester of the 2023–2024 academic year. Aula Pirani, Mattatoio, Rome. Participation in the exhibition and collective curation.",
+      "links": [
+        {
+          "label": "Locandina ufficiale (PDF)",
+          "url": "https://apps.uniroma3.it/ateneo/memo/files/pub_Locandina_7400c67e-e453-4e29-993a-bd8ec64c84ae.pdf"
+        }
+      ]
     },
     {
       "id": "bartlett",
