@@ -29,5 +29,33 @@
       "/parigi-marzo-26/11.jpg",
       "/parigi-marzo-26/12.jpg"
     ]
+  },
+  {
+    "id": "arti-civiche",
+    "title": "Terreni ospitali — Arti civiche",
+    "title_en": "Hospitable grounds — Civic arts",
+    "year": 2023,
+    "date": "Luglio 2023",
+    "date_en": "July 2023",
+    "type": "Documentazione",
+    "type_en": "Documentation",
+    "place": "Roma, Italia",
+    "place_en": "Rome, Italy",
+    "album": true,
+    "description": "Creazione di un habitat per ospiti spontanei. Un’esperienza di ospitalità e cura reciproca nell’ambito del corso di Arti civiche, conclusa il 6 luglio 2023. Piantare pomodori spontanei e sistemare il sistema di irrigazione diventano gesti attraverso cui restituire l’ospitalità ricevuta.",
+    "description_en": "Creating a habitat for spontaneous guests. An experience of hospitality and mutual care within the Civic Arts course, concluding on 6 July 2023. Planting volunteer tomato seedlings and repairing the irrigation system become gestures through which to reciprocate the hospitality received.",
+    "credit": "Con Emma Capponi e Giovanni Belia.",
+    "credit_en": "With Emma Capponi and Giovanni Belia.",
+    "cover": "/arti-civiche/03.jpg",
+    "images": [
+      "/arti-civiche/03.jpg",
+      "/arti-civiche/04.jpg",
+      "/arti-civiche/05.jpg",
+      "/arti-civiche/01.jpg",
+      "/arti-civiche/02.jpg",
+      "/arti-civiche/06.jpg",
+      "/arti-civiche/07.jpg",
+      "/arti-civiche/locandina.jpg"
+    ]
   }
 ]
