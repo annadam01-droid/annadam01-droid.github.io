@@ -539,7 +539,90 @@
         },
         {
           "name": "other",
-          "label": "Mostre e workshop",
+          "label": "Mostre, workshop e organizzazione",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "id",
+              "label": "Identificativo (unico, senza spazi)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Titolo",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_en",
+              "label": "Titolo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "year",
+              "label": "Anno",
+              "type": "number"
+            },
+            {
+              "name": "date",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "date_en",
+              "label": "Periodo (EN)",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Descrizione",
+              "type": "text"
+            },
+            {
+              "name": "description_en",
+              "label": "Descrizione (EN)",
+              "type": "text"
+            },
+            {
+              "name": "meta",
+              "label": "Informazioni",
+              "type": "string"
+            },
+            {
+              "name": "meta_en",
+              "label": "Informazioni (EN)",
+              "type": "string"
+            },
+            {
+              "name": "target",
+              "label": "Identificativo del progetto collegato",
+              "type": "string"
+            },
+            {
+              "name": "links",
+              "label": "Collegamenti",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Testo",
+                  "type": "string"
+                },
+                {
+                  "name": "url",
+                  "label": "URL",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "volunteering",
+          "label": "Volontariato",
           "type": "object",
           "list": true,
           "fields": [
