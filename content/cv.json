@@ -1,0 +1,131 @@
+{
+  "education": [
+    {
+      "id": "future-garden",
+      "title": "Future Garden",
+      "year": 2026,
+      "date": "2026–2027",
+      "meta": "Università Iuav di Venezia · Master di II livello",
+      "description": "Master universitario di II livello in corso. Conseguimento del titolo previsto a dicembre 2027.",
+      "meta_en": "Iuav University of Venice · Second-level postgraduate master’s programme",
+      "description_en": "Second-level postgraduate master’s programme in progress. Expected completion in December 2027."
+    },
+    {
+      "id": "lm4",
+      "title": "Laurea magistrale in Progettazione Urbana",
+      "year": 2026,
+      "date": "2023–2026",
+      "meta": "Università Roma Tre · LM-4 · 110/110 e lode",
+      "description": "Conseguita il 26 febbraio 2026. Tesi: Paesaggio anfibio. L’acqua come matrice narrativa e spaziale per la trasformazione di Isola Sacra, con Emma Capponi. Relatrice Annalisa Metta; correlatore Federico Broggini.",
+      "links": [
+        {
+          "label": "Vai al progetto di tesi",
+          "url": "#entry/paesaggio-anfibio"
+        }
+      ],
+      "title_en": "Master’s degree in Urban Design",
+      "meta_en": "Roma Tre University · LM-4 · 110/110 cum laude",
+      "description_en": "Awarded on 26 February 2026. Thesis: Amphibious landscape. Water as a narrative and spatial framework for the transformation of Isola Sacra, with Emma Capponi. Supervisor: Annalisa Metta; co-supervisor: Federico Broggini."
+    },
+    {
+      "id": "tum",
+      "title": "Technische Universität München",
+      "year": 2025,
+      "date": "2024–2025",
+      "meta": "Erasmus+ magistrale · Monaco di Baviera",
+      "description": "Esperienza di studio in Germania. Corsi: Green Technologies – Living Architecture, Affordable Housing, Closing the Circle, Structural Design Research e Integrated Product Design.",
+      "meta_en": "Erasmus+ master’s exchange · Munich",
+      "description_en": "Study period in Germany. Courses: Green Technologies – Living Architecture, Affordable Housing, Closing the Circle, Structural Design Research and Integrated Product Design."
+    },
+    {
+      "id": "triennale",
+      "title": "Laurea in Scienze dell’Architettura",
+      "year": 2023,
+      "date": "2020–2023",
+      "meta": "Università Roma Tre · L-17",
+      "description": "Titolo conseguito il 21 dicembre 2023.",
+      "title_en": "Bachelor’s degree in Architectural Sciences",
+      "meta_en": "Roma Tre University · L-17",
+      "description_en": "Awarded on 21 December 2023."
+    },
+    {
+      "id": "malaquais",
+      "title": "ENSA Paris-Malaquais",
+      "year": 2022,
+      "date": "Febbraio–giugno 2022",
+      "meta": "Erasmus+ triennale · Parigi",
+      "description": "École nationale supérieure d’architecture Paris-Malaquais.",
+      "date_en": "February–June 2022",
+      "meta_en": "Erasmus+ bachelor’s exchange · Paris"
+    }
+  ],
+  "practice": [
+    {
+      "id": "wagon",
+      "title": "Wagon Landscaping",
+      "year": 2026,
+      "date": "Ottobre–dicembre 2026",
+      "meta": "Tirocinio in architettura del paesaggio · Parigi",
+      "description": "Esperienza in corso (conclusione prevista a dicembre 2026). Collaborazione alla progettazione di spazi aperti, elaborazione di disegni e materiali grafici, approfondimento di strategie vegetali.",
+      "date_en": "October–December 2026",
+      "meta_en": "Landscape architecture internship · Paris",
+      "description_en": "Internship in progress (expected completion in December 2026). Collaboration on open space design, drawings and graphic material, and development of planting strategies."
+    },
+    {
+      "id": "mathieu",
+      "title": "Studio Mathieu Lucas",
+      "year": 2026,
+      "date": "Aprile–settembre 2026",
+      "meta": "Tirocinio in architettura del paesaggio · Parigi",
+      "description": "Analisi territoriali e progettuali, ricerca paesaggistica, sviluppo di proposte per spazi pubblici e produzione di elaborati grafici dalla scala territoriale al dettaglio.",
+      "date_en": "April–September 2026",
+      "meta_en": "Landscape architecture internship · Paris",
+      "description_en": "Territorial and design analysis, landscape research, development of public space proposals and graphic material from territorial scale to detail."
+    },
+    {
+      "id": "quirinale",
+      "title": "Palazzo del Quirinale",
+      "year": 2023,
+      "date": "2022–2023",
+      "meta": "Mediazione culturale · Roma",
+      "description": "Accompagnamento dei visitatori negli spazi istituzionali, storici, artistici e architettonici del Palazzo, con attività di divulgazione culturale.",
+      "meta_en": "Cultural mediation · Rome",
+      "description_en": "Guided visits through the institutional, historical, artistic and architectural spaces of the palace, including cultural interpretation."
+    }
+  ],
+  "other": [
+    {
+      "id": "trees-time",
+      "title": "Trees, Time, Architecture!",
+      "year": 2025,
+      "date": "2024–2025",
+      "meta": "Esposizione · Pinakothek der Moderne, Monaco",
+      "target": "fab-tree-hab",
+      "meta_en": "Exhibition · Pinakothek der Moderne, Munich"
+    },
+    {
+      "id": "fai",
+      "title": "Giornate FAI",
+      "year": 2023,
+      "meta": "Cassa Depositi e Prestiti · Roma",
+      "description": "Supporto all’organizzazione e all’accoglienza del pubblico durante l’apertura straordinaria della sede.",
+      "title_en": "FAI Open Days",
+      "meta_en": "Cassa Depositi e Prestiti · Rome",
+      "description_en": "Support with event organisation and visitor reception during the special public opening of the headquarters."
+    },
+    {
+      "id": "bartlett",
+      "title": "Scuola estiva di architettura",
+      "year": 2019,
+      "date": "Luglio 2019",
+      "meta": "The Bartlett, UCL · Londra",
+      "description": "Programma intensivo di introduzione all’architettura, dedicato ai principi della progettazione e alle metodologie creative.",
+      "title_en": "Summer School in Architecture",
+      "date_en": "July 2019",
+      "meta_en": "The Bartlett, UCL · London",
+      "description_en": "Intensive introductory architecture programme focused on design principles and creative methodologies."
+    }
+  ],
+  "bio": "Nata a Roma nel 2001, si laurea con lode in Progettazione Urbana presso l’Università Roma Tre nel 2026, dopo periodi di studio all’ENSA Paris-Malaquais e alla Technische Universität München.\n\nNel 2026 collabora a Parigi con Studio Mathieu Lucas e Wagon Landscaping. Attualmente è iscritta al master di II livello Future Garden presso l’Università Iuav di Venezia.\n\nLa sua attività si sviluppa tra progettazione del paesaggio e ricerca territoriale, con particolare interesse per le relazioni tra processi ecologici e trasformazioni del territorio.",
+  "bio_en": "Born in Rome in 2001, she graduated with honours in Urban Design from Roma Tre University in 2026, following periods of study at ENSA Paris-Malaquais and the Technical University of Munich.\n\nIn 2026 she collaborated with Studio Mathieu Lucas and Wagon Landscaping in Paris. She is currently enrolled in the postgraduate second-level master’s programme Future Garden at Iuav University of Venice.\n\nHer work spans landscape design and territorial research, with a particular interest in the relationships between ecological processes and territorial transformations."
+}
